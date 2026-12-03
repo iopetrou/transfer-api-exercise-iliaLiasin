@@ -158,4 +158,8 @@ curl -X POST http://localhost:8081/api/v1/transactions/transfer \
   }'
 ```
 
+```bash
+curl -X GET http://localhost:8081/api/v1/transactions/dc5d51be-d88c-47bb-8a56-0296df708068
+```
+
 Good luck! 🚀

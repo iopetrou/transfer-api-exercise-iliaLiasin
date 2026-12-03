@@ -45,6 +45,9 @@ public class TransactionEntity {
     @Column(name = "to_account_balance", precision = 19, scale = 2, nullable = false)
     private BigDecimal toAccountBalance;
 
+    @Column(name= "idempotency_key")
+    private String idempotencyKey;
+
     public enum TransferStatus {
         COMPLETED, FAILED
     }
